@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adopta a tu Abuelo</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #CBE7F5; /* celeste suave */
+      color: #4B2E05; /* café oscuro */
+      margin:0;
+      padding:0;
+    }
+    header {
+      background-color: #4B2E05;
+      color: #fff;
+      text-align:center;
+      padding: 20px;
+    }
+    section {
+      width: 85%;
+      margin: 30px auto;
+      background-color: #fff;
+      border-radius: 8px;
+      padding:20px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+    h1, h2 {
+      margin:0 0 10px 0;
+    }
+    label {
+      display:block;
+      margin-top:10px;
+      font-weight:600;
+    }
+    select, input, textarea {
+      width:100%;
+      padding:8px;
+      margin-top:5px;
+      border:1px solid #aaa;
+      border-radius:4px;
+    }
+    button {
+      padding:10px 20px;
+      border:none;
+      border-radius:4px;
+      background-color:#4B2E05;
+      color:#fff;
+      cursor:pointer;
+      font-size:1rem;
+      transition: background-color .3s;
+    }
+    button:hover {
+      background-color:#6A4A1F;
+    }
+    .galeria {
+      display:flex;
+      flex-wrap:wrap;
+      gap:12px;
+      justify-content:center;
+    }
+    .galeria img {
+      width:160px;
+      height:160px;
+      object-fit:cover;
+      border-radius:8px;
+      transition: transform .3s;
+    }
+    .galeria img:hover {
+      transform:scale(1.05);
+    }
+    table {
+      width:100%;
+      border-collapse:collapse;
+      margin-top:15px;
+    }
+    th, td {
+      padding:12px;
+      text-align:center;
+      border-bottom:1px solid #ddd;
+    }
+    th {
+      background-color:#f5f5f5;
+    }
+    footer {
+      text-align:center;
+      padding:15px;
+      background-color:#4B2E05;
+      color:#fff;
+      margin-top:30px;
+    }
+    audio {
+      display:none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Música de fondo sin copyright -->
+  <audio autoplay loop>
+    <source src="ruta-a-tu-pista-sin-copyright.mp3" type="audio/mp3">
+    Tu navegador no soporta audio.
+  </audio>
+
+  <header>
+    <h1>🎈 Adopta a tu Abuelo</h1>
+    <p>Conecta corazones, comparte historias y regala compañía.</p>
+  </header>
+
+  <section>
+    <h2>🔍 Encuentra a tu Abuelo Ideal</h2>
+    <form>
+      <label>Edad del Abuelo:</label>
+      <select>
+        <option>60-70</option>
+        <option>71-80</option>
+        <option>81-90</option>
+        <option>91 o más</option>
+      </select>
+
+      <label>Género:</label>
+      <select>
+        <option>Masculino</option>
+        <option>Femenino</option>
+        <option>Otro</option>
+      </select>
+
+      <label>Región (Municipios de Nuevo León):</label>
+      <select>
+        <option>Monterrey</option>
+        <option>San Pedro Garza García</option>
+        <option>Guadalupe</option>
+        <option>Apodaca</option>
+        <option>Escobedo</option>
+        <option>Santa Catarina</option>
+        <option>San Nicolás</option>
+        <option>Linares</option>
+        <option>Santiago</option>
+      </select>
+
+      <button type="button" onclick="alert('Búsqueda realizada con éxito ❤️')">Buscar</button>
+    </form>
+  </section>
+
+  <section>
+    <h2>📸 Galería de Abuelos</h2>
+    <div class="galeria">
+      <!-- Aquí coloca URLs de imágenes de abuelos de Google o libre uso -->
+      <img src="https://example.com/abuelo1.jpg" alt="Abuelo 1">
+      <img src="https://example.com/abuelo2.jpg" alt="Abuelo 2">
+      <img src="https://example.com/abuela1.jpg" alt="Abuela 1">
+      <img src="https://example.com/abuela2.jpg" alt="Abuela 2">
+    </div>
+  </section>
+
+  <section>
+    <h2>📅 Agenda una Cita</h2>
+    <table>
+      <tr>
+        <th>Fecha</th>
+        <th>Hora</th>
+        <th>Disponibilidad</th>
+        <th>Reservar</th>
+      </tr>
+      <tr>
+        <td>20/11/2025</td>
+        <td>10:00 AM</td>
+        <td>Disponible</td>
+        <td><button>Agendar</button></td>
+      </tr>
+      <tr>
+        <td>21/11/2025</td>
+        <td>02:00 PM</td>
+        <td>Disponible</td>
+        <td><button>Agendar</button></td>
+      </tr>
+    </table>
+  </section>
+
+  <section>
+    <h2>📞 Contáctanos</h2>
+    <form>
+      <label>Tu Nombre:</label>
+      <input type="text" placeholder="Escribe tu nombre">
+      <label>Correo Electrónico:</label>
+      <input type="email" placeholder="nombre@correo.com">
+      <label>Mensaje:</label>
+      <textarea rows="4" placeholder="Escribe tu mensaje aquí…"></textarea>
+      <button>Enviar Mensaje</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Adopta a tu Abuelo | Inspirado en la película “Up” 🎈</p>
+  </footer>
+
+</body>
+</html>
